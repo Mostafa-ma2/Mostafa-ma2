@@ -18,6 +18,8 @@ Founder and software engineer at **Webseven** (Germany). I build hosted web prod
 - [AI SaaS starter kit vs building from scratch](https://novakit.webseven.agency/blog/ai-saas-starter-vs-build-from-scratch)
 - [How to add multi-tenant workspaces to a Next.js AI app](https://novakit.webseven.agency/blog/multi-tenant-workspaces-nextjs-ai-app)
 - [How to price an AI SaaS: credits, seats and one-time licenses](https://novakit.webseven.agency/blog/how-to-price-an-ai-saas)
+- [Browser-based PDF tools without uploading](https://webseven.agency/en/blog/browser-pdf-tools-without-upload-2027)
+- [How to remove photo location data before sharing](https://webseven.agency/en/blog/remove-photo-location-metadata-browser-2027)
 
 ## Webseven
 
