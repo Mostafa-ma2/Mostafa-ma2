@@ -8,7 +8,7 @@ Founder and software engineer at **Webseven** (Germany). I build hosted web prod
 - **[NovaKit AI](https://novakit.webseven.agency)** — a Next.js 16 AI SaaS starter with auth, billing, multi-tenancy, admin dashboard, CRM and a unified AI gateway. One-time source license from $99 (Starter $99, Pro $199, Agency $399, 30-day money-back guarantee).
 - **Free browser tools** — run locally in your browser, no upload and no signup:
   - [PDF Toolkit](https://pdf.webseven.agency) — merge, split, compress, rotate and convert PDFs
-  - [Image Compressor](https://compress.webseven.agency) — convert JPG, PNG, WebP, AVIF and BMP to WebP or AVIF
+  - [Image Compressor](https://compress.webseven.agency) — convert JPG, PNG, WebP, AVIF, HEIC and BMP locally, with a HEIC to JPG converter
   - [13 Calculators](https://calc.webseven.agency) — finance, health, date/time, percentage, converters and aspect ratio
 
 ## Guides
@@ -19,6 +19,8 @@ Founder and software engineer at **Webseven** (Germany). I build hosted web prod
 - [Directory website examples by niche](https://directoryproai.webseven.agency/blog/directory-website-examples-by-niche)
 - [How to turn a spreadsheet into a directory website](https://directoryproai.webseven.agency/blog/turn-a-spreadsheet-into-a-directory-website)
 - [How to monetize a directory website without hurting trust](https://directoryproai.webseven.agency/blog/how-to-monetize-a-directory-website)
+- [SEO for directories: the only checklist you need](https://directoryproai.webseven.agency/blog/seo-for-directories-the-only-checklist-you-need)
+- [Multi-tenant architecture notes from a directory platform](https://directoryproai.webseven.agency/blog/multi-tenant-architecture-notes)
 
 ### NovaKit AI
 
@@ -34,6 +36,7 @@ Founder and software engineer at **Webseven** (Germany). I build hosted web prod
 
 - [Browser-based PDF tools without uploading](https://webseven.agency/en/blog/browser-pdf-tools-without-upload-2027)
 - [How to compress a PDF to 200 KB without uploading it](https://webseven.agency/en/blog/compress-pdf-200kb-browser-2027)
+- [How to convert HEIC photos to JPG in your browser without uploading](https://webseven.agency/en/blog/heic-to-jpg-browser-2027)
 - [How to remove photo location data before sharing](https://webseven.agency/en/blog/remove-photo-location-metadata-browser-2027)
 - [How to compress an image to 200 KB without uploading it](https://webseven.agency/en/blog/compress-image-to-200kb-browser-2027)
 - [Loan, mortgage and compound interest calculators explained](https://webseven.agency/en/blog/loan-mortgage-calculator-guide-2027)
