@@ -33,6 +33,7 @@ Founder and software engineer at **Webseven** (Germany). I build hosted web prod
 ### Webseven free tools
 
 - [Browser-based PDF tools without uploading](https://webseven.agency/en/blog/browser-pdf-tools-without-upload-2027)
+- [How to compress a PDF to 200 KB without uploading it](https://webseven.agency/en/blog/compress-pdf-200kb-browser-2027)
 - [How to remove photo location data before sharing](https://webseven.agency/en/blog/remove-photo-location-metadata-browser-2027)
 - [How to compress an image to 200 KB without uploading it](https://webseven.agency/en/blog/compress-image-to-200kb-browser-2027)
 - [Loan, mortgage and compound interest calculators explained](https://webseven.agency/en/blog/loan-mortgage-calculator-guide-2027)
