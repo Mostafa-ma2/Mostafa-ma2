@@ -13,11 +13,25 @@ Founder and software engineer at **Webseven** (Germany). I build hosted web prod
 
 ## Guides
 
+### DirectoryPro AI
+
+- [How to start an AI tools directory (without writing code)](https://directoryproai.webseven.agency/blog/how-to-start-an-ai-tools-directory)
+- [Directory website examples by niche](https://directoryproai.webseven.agency/blog/directory-website-examples-by-niche)
 - [How to turn a spreadsheet into a directory website](https://directoryproai.webseven.agency/blog/turn-a-spreadsheet-into-a-directory-website)
 - [How to monetize a directory website without hurting trust](https://directoryproai.webseven.agency/blog/how-to-monetize-a-directory-website)
+
+### NovaKit AI
+
 - [AI SaaS starter kit vs building from scratch](https://novakit.webseven.agency/blog/ai-saas-starter-vs-build-from-scratch)
 - [How to add multi-tenant workspaces to a Next.js AI app](https://novakit.webseven.agency/blog/multi-tenant-workspaces-nextjs-ai-app)
 - [How to price an AI SaaS: credits, seats and one-time licenses](https://novakit.webseven.agency/blog/how-to-price-an-ai-saas)
+- [How we route across five AI providers without breaking streaming](https://novakit.webseven.agency/blog/routing-across-ai-providers)
+- [Usage-based billing with Stripe, without the spreadsheets](https://novakit.webseven.agency/blog/usage-based-billing-with-stripe)
+- [Multi-tenant auth without the permission spaghetti](https://novakit.webseven.agency/blog/multi-tenant-auth-patterns)
+- [From empty repo to launch in 11 days](https://novakit.webseven.agency/blog/launch-ai-saas-in-11-days)
+
+### Webseven free tools
+
 - [Browser-based PDF tools without uploading](https://webseven.agency/en/blog/browser-pdf-tools-without-upload-2027)
 - [How to remove photo location data before sharing](https://webseven.agency/en/blog/remove-photo-location-metadata-browser-2027)
 
