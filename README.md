@@ -4,18 +4,26 @@ Founder and software engineer at **Webseven** (Germany). I build hosted web prod
 
 ## What I'm building
 
-- **[DirectoryPro AI](https://directoryproai.webseven.agency)** — a hosted platform for launching and running directory websites: 7 starter templates, AI listing studio with human review, multi-tenant workspaces, vendor dashboards, custom domains, REST API and one-time licenses from $49.
-- **[NovaKit AI](https://novakit.webseven.agency)** — a Next.js 16 AI SaaS starter with auth, billing, multi-tenancy, admin dashboard, CRM and a unified AI gateway.
+- **[DirectoryPro AI](https://directoryproai.webseven.agency)** — a hosted platform for launching and running directory websites: 7 starter templates, AI listing studio with human review, multi-tenant workspaces, vendor dashboards, custom domains, REST API and one-time licenses from $49 (Pro $49, Business $98, Lifetime $147, 14-day money-back guarantee).
+- **[NovaKit AI](https://novakit.webseven.agency)** — a Next.js 16 AI SaaS starter with auth, billing, multi-tenancy, admin dashboard, CRM and a unified AI gateway. One-time source license from $99 (Starter $99, Pro $199, Agency $399, 30-day money-back guarantee).
 - **Free browser tools** — run locally in your browser, no upload and no signup:
   - [PDF Toolkit](https://pdf.webseven.agency) — merge, split, compress, rotate and convert PDFs
   - [Image Compressor](https://compress.webseven.agency) — convert JPG, PNG, WebP, AVIF and BMP to WebP or AVIF
   - [13 Calculators](https://calc.webseven.agency) — finance, health, date/time, percentage, converters and aspect ratio
 
+## Guides
+
+- [How to turn a spreadsheet into a directory website](https://directoryproai.webseven.agency/blog/turn-a-spreadsheet-into-a-directory-website)
+- [How to monetize a directory website without hurting trust](https://directoryproai.webseven.agency/blog/how-to-monetize-a-directory-website)
+- [AI SaaS starter kit vs building from scratch](https://novakit.webseven.agency/blog/ai-saas-starter-vs-build-from-scratch)
+- [How to add multi-tenant workspaces to a Next.js AI app](https://novakit.webseven.agency/blog/multi-tenant-workspaces-nextjs-ai-app)
+- [How to price an AI SaaS: credits, seats and one-time licenses](https://novakit.webseven.agency/blog/how-to-price-an-ai-saas)
+
 ## Webseven
 
 - Website: [webseven.agency](https://webseven.agency)
 - Contact: hello@webseven.agency
-- Tools are available in English, German and French.
+- Products and tools are available in English, German and French.
 
 ## Background
 
