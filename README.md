@@ -1,4 +1,4 @@
-یم# Mostafa Abedini
+# Mostafa Abedini
 
 Founder and software engineer at **Webseven** (Germany). I build hosted web products and privacy-first browser tools.
 
